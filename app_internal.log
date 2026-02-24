@@ -1,0 +1,17 @@
+2026-02-24 16:51:42,669 - BusinessResearchEngine - INFO - Data Health Scan - Status: Good, Score: 90
+2026-02-24 16:51:42,669 - BusinessResearchEngine - WARNING - Diagnostic Hit: Balance sheet mismatch in years: [2021, 2022, 2023, 2024].
+2026-02-24 16:52:14,868 - BusinessResearchEngine - WARNING - Anomaly Detected: Abnormal revenue movement (>200%) in [2023].
+2026-02-24 16:52:14,886 - BusinessResearchEngine - WARNING - Diagnostic Warning: High financial volatility detected (Highly Volatile).
+2026-02-24 16:52:14,912 - BusinessResearchEngine - WARNING - Anomaly Detected: Abnormal revenue movement (>200%) in [2023].
+2026-02-24 16:52:14,912 - BusinessResearchEngine - WARNING - Diagnostic Warning: High financial volatility detected (Moderate).
+2026-02-24 16:52:14,925 - BusinessResearchEngine - WARNING - Integrity Warning: Potential unit mismatch (e.g., thousands vs millions) suspected in Revenue, Total Assets.
+2026-02-24 16:52:14,926 - BusinessResearchEngine - WARNING - Anomaly Detected: Abnormal revenue movement (>200%) in [2023].
+2026-02-24 17:10:37,459 - BusinessResearchEngine - WARNING - Integrity Warning: Balance sheet mismatch in years: [2021, 2022, 2023, 2024].
+2026-02-24 17:10:37,463 - BusinessResearchEngine - INFO - Data Health Scan - Status: Good, Score: 90
+2026-02-24 17:10:37,463 - BusinessResearchEngine - WARNING - Diagnostic Hit: Balance sheet mismatch in years: [2021, 2022, 2023, 2024].
+2026-02-24 17:14:53,506 - BusinessResearchEngine - WARNING - Integrity Warning: Balance sheet mismatch in years: [2021, 2022, 2023, 2024].
+2026-02-24 17:14:53,511 - BusinessResearchEngine - INFO - Data Health Scan - Status: Good, Score: 90
+2026-02-24 17:14:53,511 - BusinessResearchEngine - WARNING - Diagnostic Hit: Balance sheet mismatch in years: [2021, 2022, 2023, 2024].
+2026-02-24 17:25:17,199 - BusinessResearchEngine - WARNING - Integrity Warning: Balance sheet mismatch in years: [2021, 2022, 2023, 2024].
+2026-02-24 17:25:17,202 - BusinessResearchEngine - INFO - Data Health Scan - Status: Good, Score: 90
+2026-02-24 17:25:17,203 - BusinessResearchEngine - WARNING - Diagnostic Hit: Balance sheet mismatch in years: [2021, 2022, 2023, 2024].
